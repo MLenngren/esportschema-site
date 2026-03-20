@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="esportschema.com — esports/gaming-themed domain name available for purchase." />
+    <title>Esport Schema — Domain For Sale</title>
+
+    <!-- Google Fonts CDN is allowed by ticket requirements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #080816;
+        --bg-2: #0d0d24;
+        --panel: rgba(255, 255, 255, 0.04);
+        --panel-2: rgba(255, 255, 255, 0.06);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.72);
+        --muted-2: rgba(255, 255, 255, 0.58);
+        --accent: #00f0ff;
+        --accent-2: #bf5af2;
+        --warn: #ff3b7a;
+
+        --shadow: 0 18px 55px rgba(0, 0, 0, 0.55);
+        --radius: 18px;
+        --ring: 0 0 0 4px rgba(0, 240, 255, 0.18);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        background: radial-gradient(1200px 850px at 20% 0%, rgba(0, 240, 255, 0.16), transparent 55%),
+          radial-gradient(900px 700px at 90% 20%, rgba(191, 90, 242, 0.08), transparent 52%),
+          linear-gradient(180deg, var(--bg), var(--bg-2));
+        overflow-x: hidden;
+      }
+
+      /* Subtle neon grid texture without external assets */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        background-size: 44px 44px;
+        opacity: 0.22;
+        mask-image: radial-gradient(900px 650px at 30% 12%, #000 30%, transparent 65%);
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .container {
+        width: min(1040px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        backdrop-filter: blur(10px);
+        background: rgba(8, 8, 22, 0.58);
+        border-bottom: 1px solid rgba(0, 240, 255, 0.12);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0;
+        gap: 12px;
+      }
+
+      .mini-mark {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .mini-mark-badge {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, rgba(0, 240, 255, 0.22), rgba(191, 90, 242, 0.10));
+        border: 1px solid rgba(0, 240, 255, 0.26);
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .mini-mark-badge::before {
+        content: "";
+        position: absolute;
+        inset: -2px;
+        background: repeating-linear-gradient(
+          90deg,
+          rgba(0, 240, 255, 0.0) 0,
+          rgba(0, 240, 255, 0.0) 10px,
+          rgba(0, 240, 255, 0.22) 10px,
+          rgba(0, 240, 255, 0.22) 12px
+        );
+        transform: rotate(-10deg);
+        opacity: 0.85;
+      }
+
+      .mini-mark-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.05;
+      }
+
+      .mini-mark-text strong {
+        font-family: "Orbitron", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+      }
+
+      .mini-mark-text span {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 12px;
+        color: var(--muted-2);
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 9px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(0, 240, 255, 0.22);
+        background: rgba(255, 255, 255, 0.03);
+        text-decoration: none;
+        color: var(--muted);
+        font-size: 14px;
+        white-space: nowrap;
+      }
+
+      .pill .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 4px rgba(0, 240, 255, 0.18);
+      }
+
+      main {
+        padding: 54px 0 74px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 22px;
+        align-items: stretch;
+      }
+
+      .card {
+        border-radius: var(--radius);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.028));
+        border: 1px solid rgba(0, 240, 255, 0.16);
+        box-shadow: var(--shadow);
+      }
+
+      .hero-left {
+        padding: 28px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-left::after {
+        content: "";
+        position: absolute;
+        right: -120px;
+        top: -120px;
+        width: 360px;
+        height: 360px;
+        border-radius: 999px;
+        background: radial-gradient(circle at 30% 30%, rgba(191, 90, 242, 0.16), transparent 60%);
+        filter: blur(1px);
+        opacity: 0.95;
+      }
+
+      /* CSS wordmark/logo */
+      .wordmark {
+        margin: 0;
+        font-family: "Orbitron", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        font-size: clamp(34px, 4.6vw, 54px);
+        letter-spacing: -0.4px;
+        line-height: 1.05;
+      }
+
+      .wordmark .esport {
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.95);
+      }
+
+      .wordmark .schema {
+        font-weight: 700;
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        position: relative;
+      }
+
+      .wordmark .schema::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -10px;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          rgba(0, 240, 255, 0.0),
+          rgba(0, 240, 255, 0.85),
+          rgba(191, 90, 242, 0.0)
+        );
+      }
+
+      .tagline {
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 18px;
+        max-width: 62ch;
+      }
+
+      .tagline b {
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 18px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 240, 255, 0.22);
+        background: rgba(0, 240, 255, 0.12);
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+        transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+        will-change: transform;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: rgba(191, 90, 242, 0.34);
+        background: rgba(0, 240, 255, 0.16);
+      }
+
+      .btn:focus-visible {
+        outline: none;
+        box-shadow: var(--ring);
+      }
+
+      .btn.secondary {
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--muted);
+      }
+
+      .btn .mono {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 13px;
+        opacity: 0.9;
+      }
+
+      .hero-right {
+        padding: 20px;
+        display: grid;
+        grid-template-rows: auto auto 1fr;
+        gap: 12px;
+      }
+
+      .sale {
+        padding: 16px 16px 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 59, 122, 0.32);
+        background: linear-gradient(180deg, rgba(255, 59, 122, 0.12), rgba(255, 255, 255, 0.02));
+      }
+
+      .sale h2 {
+        margin: 0;
+        font-family: "Orbitron", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        font-size: 18px;
+        letter-spacing: 0.2px;
+      }
+
+      .sale p {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .sale a {
+        color: rgba(255, 255, 255, 0.92);
+        font-weight: 600;
+        text-decoration: underline;
+        text-decoration-color: rgba(255, 59, 122, 0.70);
+        text-underline-offset: 3px;
+      }
+
+      .schema-panel {
+        border-radius: 14px;
+        border: 1px solid rgba(0, 240, 255, 0.16);
+        background: rgba(255, 255, 255, 0.03);
+        overflow: hidden;
+      }
+
+      .schema-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        border-bottom: 1px solid rgba(0, 240, 255, 0.12);
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .schema-head .mono {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+      }
+
+      .schema-body {
+        padding: 10px 12px 12px;
+        display: grid;
+        gap: 10px;
+      }
+
+      .schema-hr {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        color: rgba(255, 255, 255, 0.55);
+        line-height: 1;
+        user-select: none;
+      }
+
+      .schema-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+        align-items: center;
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.86);
+      }
+
+      .schema-row .key {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .schema-row .val {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .live {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        border: 1px solid rgba(0, 240, 255, 0.22);
+        background: rgba(0, 240, 255, 0.10);
+        color: rgba(0, 240, 255, 0.92);
+      }
+
+      .pulse {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 0 rgba(0, 240, 255, 0.0);
+        animation: pulse 1.7s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(0, 240, 255, 0.0);
+          opacity: 0.75;
+        }
+        40% {
+          box-shadow: 0 0 0 10px rgba(0, 240, 255, 0.12);
+          opacity: 1;
+        }
+        100% {
+          box-shadow: 0 0 0 18px rgba(0, 240, 255, 0.0);
+          opacity: 0.78;
+        }
+      }
+
+      section {
+        margin-top: 22px;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+
+      .section-card {
+        padding: 20px;
+      }
+
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--muted-2);
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 12px;
+        letter-spacing: 0.25px;
+        text-transform: uppercase;
+      }
+
+      .kicker .bar {
+        width: 16px;
+        height: 2px;
+        background: linear-gradient(90deg, rgba(0, 240, 255, 0.0), rgba(0, 240, 255, 0.9));
+      }
+
+      h2 {
+        margin: 10px 0 0;
+        font-family: "Orbitron", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        font-size: 20px;
+      }
+
+      p {
+        margin: 10px 0 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      li {
+        margin: 6px 0;
+      }
+
+      .domain-callout {
+        padding: 22px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(0, 240, 255, 0.18);
+        background: linear-gradient(180deg, rgba(0, 240, 255, 0.10), rgba(255, 255, 255, 0.02));
+        display: grid;
+        gap: 10px;
+        box-shadow: var(--shadow);
+      }
+
+      .domain-callout strong {
+        font-weight: 700;
+      }
+
+      .domain-callout code {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.92);
+        background: rgba(0, 0, 0, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.10);
+        padding: 3px 8px;
+        border-radius: 10px;
+      }
+
+      footer {
+        padding: 22px 0 30px;
+        color: var(--muted-2);
+        font-size: 13px;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        border-top: 1px solid rgba(0, 240, 255, 0.12);
+        padding-top: 18px;
+      }
+
+      .fineprint {
+        max-width: 80ch;
+      }
+
+      /* Responsive */
+      @media (max-width: 880px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 720px) {
+        main {
+          padding: 44px 0 62px;
+        }
+
+        .hero-left {
+          padding: 22px;
+        }
+
+        .hero-right {
+          padding: 16px;
+        }
+
+        .grid-2 {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse {
+          animation: none;
+        }
+
+        .btn {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-inner">
+          <a class="mini-mark" href="#top" aria-label="Esport Schema home">
+            <span class="mini-mark-badge" aria-hidden="true"></span>
+            <span class="mini-mark-text">
+              <strong>Esport Schema</strong>
+              <span>esportschema.com</span>
+            </span>
+          </a>
+
+          <a class="pill" href="#for-sale" aria-label="Jump to domain for sale section">
+            <span class="dot" aria-hidden="true"></span>
+            Domain for sale
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="container">
+        <div class="hero">
+          <div class="card hero-left">
+            <h1 class="wordmark">
+              <span class="esport">Esport</span> <span class="schema">Schema</span>
+            </h1>
+            <p class="tagline">
+              A premium domain for esports data, tournament platforms, and gaming analytics.
+              <br />
+              <b>This domain is available for purchase.</b>
+            </p>
+
+            <div class="actions">
+              <a
+                class="btn"
+                href="mailto:marcus@lenngren.com?subject=esportschema.com%20-%20domain%20inquiry"
+              >
+                Contact
+                <span class="mono">marcus@lenngren.com</span>
+              </a>
+              <a class="btn secondary" href="#what-is-esport-schema">What could it be?</a>
+            </div>
+          </div>
+
+          <aside class="card hero-right" aria-label="Esports API schema preview">
+            <div class="sale" id="for-sale">
+              <h2>esportschema.com is for sale</h2>
+              <p>
+                If you’re building an esports platform, data API, analytics dashboard, or developer
+                tooling, this name is a clean fit. Reach out with your offer:
+                <a href="mailto:marcus@lenngren.com?subject=Offer%20for%20esportschema.com">marcus@lenngren.com</a>
+              </p>
+            </div>
+
+            <div class="schema-panel" role="group" aria-label="Schema preview (mock)">
+              <div class="schema-head">
+                <span>Schema Preview</span>
+                <span class="mono">API v1 MOCK</span>
+              </div>
+              <div class="schema-body">
+                <div class="schema-hr" aria-hidden="true">─────────────────────────────</div>
+                <div class="schema-row">
+                  <span class="key">tournament.name</span>
+                  <span class="val">"IEM Katowice"</span>
+                </div>
+                <div class="schema-row">
+                  <span class="key">tournament.game</span>
+                  <span class="val">"CS2"</span>
+                </div>
+                <div class="schema-row">
+                  <span class="key">players.count</span>
+                  <span class="val">24</span>
+                </div>
+                <div class="schema-row">
+                  <span class="key">match.status</span>
+                  <span class="val">
+                    <span class="pulse" aria-hidden="true"></span>
+                    <span class="live">LIVE</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <a class="btn secondary" href="#domain" style="justify-self: start">See details ↓</a>
+          </aside>
+        </div>
+
+        <section class="grid-2" id="what-is-esport-schema">
+          <div class="card section-card">
+            <div class="kicker"><span class="bar" aria-hidden="true"></span> Concept</div>
+            <h2>What is esport schema?</h2>
+            <p>
+              In esports, a <b>schema</b> is the shared structure for competitive data: tournaments,
+              matches, players, teams, and real‑time events. It’s how platforms make data consistent
+              across games, regions, and formats.
+            </p>
+            <ul>
+              <li><b>Tournament brackets</b>, schedules, and stage formats (groups → playoffs).</li>
+              <li><b>Player stats</b> like K/D, ADR, rating, role, and historical performance.</li>
+              <li><b>Match history</b> plus <b>event feeds</b> for live updates and automation.</li>
+            </ul>
+          </div>
+
+          <div class="card section-card">
+            <div class="kicker"><span class="bar" aria-hidden="true"></span> Why this name</div>
+            <h2>Built for esports &amp; gaming</h2>
+            <p>
+              <b>esportschema.com</b> is short, technical, and brandable — ideal for B2B APIs, analytics
+              dashboards, developer tools, or tournament infrastructure.
+            </p>
+            <ul>
+              <li>Signals <b>data</b> and <b>structure</b> without tying you to a single title.</li>
+              <li>Memorable for developers and business buyers alike.</li>
+              <li>Fits products spanning esports, gaming telemetry, and competitive insights.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="domain">
+          <div class="domain-callout">
+            <div class="kicker"><span class="bar" aria-hidden="true"></span> Domain</div>
+            <div><strong>Available for purchase:</strong> <code>esportschema.com</code></div>
+            <p>
+              To inquire, email
+              <a href="mailto:marcus@lenngren.com?subject=esportschema.com%20-%20domain%20inquiry">marcus@lenngren.com</a>
+              with your intended use and offer.
+            </p>
+            <div class="actions" style="margin-top: 6px">
+              <a class="btn" href="mailto:marcus@lenngren.com?subject=Offer%20for%20esportschema.com">Make an offer</a>
+              <a class="btn secondary" href="#top">Back to top</a>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <div class="footer-inner">
+            <div class="fineprint">
+              This page is a static landing page for <b>esportschema.com</b>. It is not affiliated with
+              any game publisher or esports organization.
+            </div>
+            <div>© <span id="year"></span> Esport Schema</div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <script>
+      // Minimal JS: set current year
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
